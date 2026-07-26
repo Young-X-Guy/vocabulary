@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "base_url": "https://your-cdn.com/audio/",
+  "packs": [
+    {
+      "id": "初中",
+      "filename": "audio_初中.zip",
+      "size": 16222114,
+      "word_count": 1985,
+      "checksum": "sha256:abcdef1234567890..."
+    },
+    {
+      "id": "高中",
+      "filename": "audio_高中.zip",
+      "size": 57671680,
+      "word_count": 3743,
+      "checksum": "sha256:..."
+    },
+    {
+      "id": "CET4",
+      "filename": "audio_CET4.zip",
+      "size": 68157440,
+      "word_count": 4544,
+      "checksum": "sha256:..."
+    },
+    {
+      "id": "CET6",
+      "filename": "audio_CET6.zip",
+      "size": 57671680,
+      "word_count": 3991,
+      "checksum": "sha256:..."
+    }
+  ]
+}
