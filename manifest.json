@@ -5,30 +5,30 @@
     {
       "id": "初中",
       "filename": "audio_初中.zip",
-      "size": 16237787,
-      "word_count": 1987,
-      "checksum": "sha256:7d9975f02f14d1d78069b44887c73532577074a3485b0c3340dbe3458133d0ea"
+      "size": 12969571,
+      "word_count": 1600,
+      "checksum": "sha256:c8ad98f3c151bc3d150d13b83f4a3b3d69a29b818a22d260096cec17e7c94d54"
     },
     {
       "id": "高中",
       "filename": "audio_高中.zip",
-      "size": 31402067,
-      "word_count": 3743,
-      "checksum": "sha256:88a44a3444149f3a93c69be35ec399a9fd5ecf6b4840f3e2de8a2de25a1f70a7"
+      "size": 30791402,
+      "word_count": 3672,
+      "checksum": "sha256:fbebf88cc1e9e8ee15775a5aa600a21d28f7accbb81dd44b9ca9afb832bf3c11"
     },
     {
       "id": "CET4",
       "filename": "audio_CET4.zip",
-      "size": 38755050,
-      "word_count": 4544,
-      "checksum": "sha256:f47c230e4e4a1fb8fb8d50745946e097060b76ecfcd5bf2203879f56ba9b8607"
+      "size": 32853475,
+      "word_count": 3846,
+      "checksum": "sha256:e6e1cafa408cb1f7c39d7ff6026497fcf3aedc32133551823f07f50f6a84de9f"
     },
     {
       "id": "CET6",
       "filename": "audio_CET6.zip",
-      "size": 35187266,
-      "word_count": 3991,
-      "checksum": "sha256:8348f921f2b61314975da876f77e6db141505a1c439b4087a7a63c60286edcb2"
+      "size": 46960612,
+      "word_count": 5406,
+      "checksum": "sha256:99577ddb5b9519e33a87174186f5316d1d32460467f1e11023965e53ddd69cc6"
     }
   ]
 }
